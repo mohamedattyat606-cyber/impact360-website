@@ -1,0 +1,7 @@
+# Keep Unix line endings in the repo so Docker/Railway (Linux) builds behave the same.
+* text=auto eol=lf
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.ico binary
